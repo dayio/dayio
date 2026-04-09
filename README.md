@@ -1,5 +1,3 @@
-# ~/dayio
-
 Welcome to my workshop. 
 
 I don't fit into standard corporate job titles. I build, break, and fix things across the entire stack. From architecting robust infrastructures and developing high-performance applications, down to low-level hardware reverse engineering. 

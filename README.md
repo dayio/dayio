@@ -23,6 +23,6 @@ I don't fit into standard corporate job titles. I build, break, and fix things a
 - **[Spotify](https://open.spotify.com/intl-fr/artist/51RzkvFAyKOe6gtXeN7XzJ)**
 - **[Apple Music](https://music.apple.com/us/artist/dayio/1547812773)**
 - **[Deezer](https://www.deezer.com/fr/artist/119225652)**
-- **[Soundcloud](https://soundcloud.com/dayio)**
+- **[Soundcloud](https://soundcloud.com/dayio/tracks)**
 ---
 *"Exploring tech from the cloud down to the hardware level."*

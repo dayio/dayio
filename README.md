@@ -3,7 +3,7 @@ Welcome to my workshop.
 I don't fit into standard corporate job titles. I build, break, and fix things across the entire stack. From architecting robust infrastructures and developing high-performance applications, down to low-level hardware reverse engineering. 
 
 ### 🛠 What I do
-- **Backend & App Development:** Building web, mobile, and CLI applications. My specialty lies in what remains unseen: designing robust backends and APIs where performance and efficiency are the absolute priorities.
+- **Backend & App Development:** Building web, mobile, and CLI applications with Laravel, Go or Python. My specialty lies in what remains unseen: designing robust backends and APIs where performance and efficiency are the absolute priorities.
 - **Infrastructure:** Architecting and maintaining reliable environments using a pragmatic mix of managed cloud services and self-hosted components. Also, I am a big advocate for **Docker Swarm** (because let's be real, you probably don't need Kubernetes).
 - **Reverse Engineering:** Tearing down hardware, analyzing binaries, firmwares, and digging into low-level code to see how things actually tick.
 - **Music Production:** Producing tracks and experimenting with audio setups under the Dayio alias.
